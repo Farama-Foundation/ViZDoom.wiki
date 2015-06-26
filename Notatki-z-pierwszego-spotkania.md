@@ -1,4 +1,4 @@
-# Podsumowanie pierwszego spotkania
+# Notatki z pierwszego spotkania
 
 ![Notki z pierwszego spotkania](https://github.com/Marqt/Vizia/blob/master/wiki/vizia-wiki-1.jpg)
 
@@ -11,7 +11,7 @@
 * Dostępny na Win, Linuxa i MacOS, najlepiej z rendererem w OpenGL dostępnym na wszystkich tych systemach. 
 * Łatwa komunikacja z zewnętrz z silnikiem, np. gdyby można mu było wysyłać komendy – mogłoby to oszczędzić trochę pracy.
 
-## Pomyły dotyczące środowiska:
+## Pomyły dotyczące środowiska
 * Środowisko dostępne na in, Linuxa i MacOS
 * Możliwość pisania algorytmów w różnych językach - wystawione API mająca bindy do wielu języków – na start padły Python, Java, Lua
 * Możliwość definiowania scenariuszy:
