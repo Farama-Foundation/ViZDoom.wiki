@@ -1,1 +1,1 @@
-Welcome to the Vizia wiki!
+Welcome to the ViZdoom wiki!
